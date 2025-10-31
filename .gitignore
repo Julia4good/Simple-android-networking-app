@@ -1,0 +1,32 @@
+# IDE files
+*.iml
+.idea/
+
+# Build files
+build/
+.gradle/
+local.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Captures
+.cxx/
+
+# Other
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Gradle cache
+.gradle/
+
+# Google services
+google-services.json
+
+# Intellij
+.idea/
+workspace.xml
